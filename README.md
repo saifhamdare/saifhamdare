@@ -1,13 +1,13 @@
 <h1 align="center">Hey 👋 I'm Saif Hamdare</h1>
-<p align="center">🚀 Frontend Developer | UI Craftsman | System Thinker | Mumbai Techie 🇮🇳</p>
+<p align="center">Frontend Engineer | React, TypeScript &amp; Next.js | Enterprise Web Applications</p>
 
 ---
 
 ### 👨‍💻 About Me
 
-- 🔭 Currently building intuitive UI experiences at **Riggle**, an FMCG software product
-- 💡 **3+ years** of hands-on experience in the **React Ecosystem** — including **Redux**, **Next.js**, and **Ant Design**
-- 🧠 Leading a cross-functional team of 8+ devs, QAs, and PMs to ship features at speed
+- I’m a frontend engineer with **4+ years** of experience building web applications with **React, TypeScript, Next.js, and Redux**.
+- My experience includes enterprise frontend work in financial services at **CRISIL**, and product engineering at **Riggle** and **ImpactGuru**.
+- I build microfrontends, reusable UI components, and API integrations, working with product, design, engineering, and QA.
 - 🛠 Built internal dashboards, reporting tools, schedulers, A/B tests, and even **custom Google Maps integrations** for route tracking
 - 🌱 Always learning — diving deeper into **TypeScript**, **clean architecture**, and advanced **state management**
 - 💬 Loves to nerd out on tech, product strategy, dev tools, and Christopher Nolan theories
@@ -72,6 +72,8 @@
 ---
 
 ### 📬 Connect with Me
+
+[Portfolio](https://saifhamdare-portfolio.netlify.app/) · [LinkedIn](https://www.linkedin.com/in/saif-hamdare/)
 
 <p align="left">
   <a href="https://www.linkedin.com/in/saif-hamdare/" target="_blank">
